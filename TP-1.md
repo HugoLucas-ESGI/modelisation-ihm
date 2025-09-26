@@ -12,10 +12,12 @@ Réponse 3
 
 ### *En vous aidant du cours sur les calques, donnez leur définition et les bonnes pratiques d'utilisation de ces calques.*
 
-Un calque dans Figma définit tout élément graphique sur une page. Il peut s'agir d'une image, d'une forme, d'une ligne de texte... Ils se superposent et s'affichent dans un ordre hiérarchique ; les ordonner correctement est donc capital. 
+Un calque dans Figma définit tout élément graphique sur une page. Il peut s'agir d'une image, d'une forme, d'une ligne de texte... Ils se superposent et s'affichent dans un ordre hiérarchique ; les ordonner correctement est donc capital.  
+
 Les calques ne doivent jamais être laissés avec leur nom de base afin de pouvoir les identifier facilement. Ils peuvent aussi être groupés entre eux, chose très utile quand plusieurs calques constituent en réalité un seul élément d'UI (La forme du bouton et le texte, par exemple). Les calques qui n'ont plus besoin d'être modifiés doivent être verrouilés pour ne pas causer de modifications accidentelles. 
 
 ### *En vous aidant du cours sur les composants, donnez la définition d'un composant (réutilisable).*
 
-Un composant (Ou "Component") est un élément d'UI de la page qui a pour fonction d'être réutilisable - Par exemple, un bouton cliquable au design que nous voulons recopier sur plusieurs pages ou pour lui donner différents états (Cliqué, avec un curseur de souris par-dessus...). 
+Un composant (Ou "Component") est un élément d'UI de la page qui a pour fonction d'être réutilisable - Par exemple, un bouton cliquable au design que nous voulons recopier sur plusieurs pages ou pour lui donner différents états (Cliqué, avec un curseur de souris par-dessus...).  
+
 En travaillant sur Figma, il est impératif de faire une page "Components" qui contient tous ces composants afin de pouvoir les réutiliser à travers tout le site.
